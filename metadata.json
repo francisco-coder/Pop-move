@@ -1,0 +1,5 @@
+{
+  "name": "POP MOVE",
+  "description": "A modern ride-sharing application with real-time map tracking and multiple vehicle options.",
+  "requestFramePermissions": ["geolocation"]
+}
